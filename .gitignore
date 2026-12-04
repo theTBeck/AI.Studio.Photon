@@ -6,3 +6,8 @@ Open-Generative-AI/
 workspace/input/
 workspace/output/
 workspace/processed/
+reel-novo-ai-associados/
+
+# Alinhamento 2026-12-04: fora do git (fica no disco)
+*.bak-raiz-*
+*.bak-claude-*
