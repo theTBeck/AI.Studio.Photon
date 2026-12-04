@@ -39,8 +39,8 @@ O Kling não gera 21:9.
 Foto local, com receita JSON:
 
 ```bash
-/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/Cinemetrica/.venv/bin/python \
-  /Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/grade-images/skills/grade-images/scripts/grade.py \
+C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/Cinemetrica/.venv/bin/python \
+  C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/grade-images/skills/grade-images/scripts/grade.py \
   render FOTO --recipe RECEITA.json --output FOTO-grade.png
 ```
 
@@ -49,21 +49,21 @@ O `python3` do sistema não tem NumPy. Esse interpretador da Cinemetrica tem. Se
 Mp4 já gerado:
 
 ```bash
-/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/Cinemetrica/.venv/bin/python -c \
-  "import sys; sys.path.insert(0,'/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/Cinemetrica'); import Cinemetrica; print(Cinemetrica.shot_detector('CLIP.mp4'))"
+C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/Cinemetrica/.venv/bin/python -c \
+  "import sys; sys.path.insert(0,'C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/Cinemetrica'); import Cinemetrica; print(Cinemetrica.shot_detector('CLIP.mp4'))"
 ```
 
 Isso mede cortes. Não gera o clipe.
 
 ## 4. O que continua fora da pasta
 
-O manual de cor já está no workspace: `/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/DCCM`. É atalho para `repos-cursor-legacy/vendor/DCCM`. Serve para o Kolho nomear a cor. O `curves.py` não gradeia o mp4.
+O manual de cor já está no workspace: `C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/DCCM`. É atalho para `repos-cursor-legacy/vendor/DCCM`. Serve para o Kolho nomear a cor. O `curves.py` não gradeia o mp4.
 
 OpenMontage fica em `Thiago-Beck/OpenMontage`. O ffmpeg deste Mac existe. A montagem de mp4 já gerados pode passar por `video_compose`. A geração de lá não é este MCP: Higgsfield Cloud usa `platform.higgsfield.ai` e o modelo padrão `seedance_2.0`; o Kling de lá é fal.ai ou a API oficial de Singapura.
 
 O catálogo e o ensaio de luz estão no arquivo `AI.Associados.code-workspace`:
 
-- `/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/amazing-digital-cinema` — lista de padrões de cinema digital. Consulta. Não gera imagem.
-- `/Users/admin/Documents/INTELIGENCIA-ARTIFICIAL/amazing-digital-cinema/direct-light` — pré-luz de estúdio branco. O Kolho ensaia posição de luz. Não é o fotograma final.
+- `C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/amazing-digital-cinema` — lista de padrões de cinema digital. Consulta. Não gera imagem.
+- `C:/TheMASTERBeck/INTELIGENCIA-ARTIFICIAL/amazing-digital-cinema/direct-light` — pré-luz de estúdio branco. O Kolho ensaia posição de luz. Não é o fotograma final.
 
 3D Jutsu e Motion Control continuam chamadas à parte. Não há código deles aqui.
